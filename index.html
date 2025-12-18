@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ricardo Maldonado Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Ricardo Maldonado Store</h1>
+    <span id="contadorCarrito">🛒 0</span>
+</header>
+
+<main class="container">
+
+    <section class="productos">
+        <h2>Productos destacados</h2>
+
+        <div class="grid">
+            <div class="producto">
+                <img src="https://picsum.photos/300/200?tech1">
+                <h3>Laptop Gamer</h3>
+                <p>$1300</p>
+                <button onclick="agregarCarrito('Laptop Gamer',1300)">Agregar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://picsum.photos/300/200?tech2">
+                <h3>Smartwatch Pro</h3>
+                <p>$450</p>
+                <button onclick="agregarCarrito('Smartwatch Pro',450)">Agregar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://picsum.photos/300/200?tech3">
+                <h3>Teclado Mecánico</h3>
+                <p>$120</p>
+                <button onclick="agregarCarrito('Teclado Mecánico',120)">Agregar</button>
+            </div>
+        </div>
+    </section>
+
+    <aside class="carrito">
+        <h2>Tu carrito</h2>
+        <ul id="listaCarrito"></ul>
+
+        <div class="total">
+            Total: $<span id="total">0</span>
+        </div>
+
+        <button class="btn-finalizar" onclick="finalizarCompra()">Finalizar compra</button>
+        <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar</button>
+    </aside>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
